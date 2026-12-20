@@ -1,0 +1,103 @@
+{
+  "packages": {
+    "com.unity.collab-proxy": {
+      "fingerprint": "a8ed216c148f5d50f1d44d3fa71768b2fba64c23"
+    },
+    "com.unity.ide.rider": {
+      "fingerprint": "d0848de07c735ccde4059855145d4f9d09f0163b"
+    },
+    "com.unity.ide.visualstudio": {
+      "fingerprint": "42af3a235209974579e5d38b6839611458b5a0dd"
+    },
+    "com.unity.inputsystem": {
+      "fingerprint": "bc9ea7bb984fca837d94783ffb52cd1a49337500"
+    },
+    "com.unity.render-pipelines.universal": {
+      "fingerprint": "7656cbfa80d1e8c630235cec146a871eb240a7d0"
+    },
+    "com.unity.ugui": {
+      "fingerprint": "fa12f6fe2b6f11e6e172f15cb8704750a2e17fb2"
+    },
+    "com.unity.render-pipelines.core": {
+      "fingerprint": "17d04a819f68d5a4a5269343fe083e9943782e06"
+    },
+    "com.unity.shadergraph": {
+      "fingerprint": "e17bbeb176057b7a9029958ffb7db5fb3342261e"
+    },
+    "com.unity.render-pipelines.universal-config": {
+      "fingerprint": "b8074c4d6c4880b7c0dec394295867d5244a3367"
+    },
+    "com.unity.searcher": {
+      "fingerprint": "a463122f2c00f83398f41790942a0793431e70ea"
+    },
+    "com.unity.graph-authoring": {
+      "fingerprint": "dff2d7dad3a14702987f9b0ba0fbcb8107711bba"
+    },
+    "com.unity.burst": {
+      "fingerprint": "c3ed5b778d5629115f36f7c7fd174bfefbb658e4"
+    },
+    "com.unity.collections": {
+      "fingerprint": "ee2dd6563e4ee039d05eea0a91d71f83747ff2f9"
+    },
+    "com.unity.profiling.core": {
+      "fingerprint": "d5d9b57c3f5b9b5bf2b38d827cdf69ef1ef73436"
+    },
+    "com.unity.nuget.mono-cecil": {
+      "fingerprint": "ecb9724e46fff855c46a4f37f0a3377a3cfffc06"
+    },
+    "com.unity.test-framework": {
+      "fingerprint": "b7c73d0e2d13213d9d4cbb5cfdaec8f3352e243f"
+    },
+    "com.unity.test-framework.performance": {
+      "fingerprint": "8442aba9118058d142e3e47c905b8b33080c671a"
+    },
+    "com.unity.ext.nunit": {
+      "fingerprint": "34629c509049f4624e307d435893dcee475cda89"
+    },
+    "com.unity.modules.accessibility": {},
+    "com.unity.modules.adaptiveperformance": {},
+    "com.unity.modules.ai": {},
+    "com.unity.modules.animation": {},
+    "com.unity.modules.androidjni": {},
+    "com.unity.modules.assetbundle": {},
+    "com.unity.modules.audio": {},
+    "com.unity.modules.cloth": {},
+    "com.unity.modules.director": {},
+    "com.unity.modules.imgui": {},
+    "com.unity.modules.imageconversion": {},
+    "com.unity.modules.jsonserialize": {},
+    "com.unity.modules.particlesystem": {},
+    "com.unity.modules.localizationruntime": {},
+    "com.unity.modules.physics": {},
+    "com.unity.modules.physics2d": {},
+    "com.unity.modules.screencapture": {},
+    "com.unity.modules.physicscore2d": {},
+    "com.unity.modules.smartstrings": {},
+    "com.unity.modules.spritemask": {},
+    "com.unity.modules.terrainphysics": {},
+    "com.unity.modules.tetgen": {},
+    "com.unity.modules.tilemap": {},
+    "com.unity.modules.timelinefoundation": {},
+    "com.unity.modules.terrain": {},
+    "com.unity.modules.uielements": {},
+    "com.unity.modules.ui": {},
+    "com.unity.modules.umbra": {},
+    "com.unity.modules.unitywebrequest": {},
+    "com.unity.modules.unityanalytics": {},
+    "com.unity.modules.unitywebrequestaudio": {},
+    "com.unity.modules.unitywebrequestassetbundle": {},
+    "com.unity.modules.unitywebrequesttexture": {},
+    "com.unity.modules.unitywebrequestwww": {},
+    "com.unity.modules.vehicles": {},
+    "com.unity.modules.video": {},
+    "com.unity.modules.vectorgraphics": {},
+    "com.unity.modules.wind": {},
+    "com.unity.modules.xr": {},
+    "com.unity.modules.subsystems": {},
+    "com.unity.modules.hierarchycore": {},
+    "com.github-glitchenzo.nugetforunity": {
+      "fingerprint": "c04c653231c807435dc74821ab56391071b4c460"
+    }
+  },
+  "schemaVersion": 1
+}

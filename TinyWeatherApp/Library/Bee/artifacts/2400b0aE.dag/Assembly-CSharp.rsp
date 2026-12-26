@@ -485,6 +485,7 @@
 -analyzer:"/home/robyn/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"/home/robyn/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"/home/robyn/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
+"Assets/Scripts/ObjectWeatherController.cs"
 "Assets/Scripts/OpenMeteo.cs"
 "Assets/Scripts/UIController.cs"
 "Assets/Scripts/WeatherData.cs"

@@ -17,3 +17,51 @@ Initialising UDS system complete:
   - Command buffer size: 8192
   - Hashmap size: 4194304
 Starting Unity Data Store Application
+[Error] Failed to remove data for hash 55722fb9a13eead7ecca8676d65241fb. Failure received from service
+ #2 print_call_stack(int)
+ #3 process_remove_multiple_command(uds_system_t*, uds_command_t*)
+ #4 uds_process_command(uds_system_t*, uds_command_t*)
+ #5 uds::ServiceCommandListener::ProcessNextCommand()
+ #6 uds::ServiceCommandListener::ExecuteCommandListenerLoop()
+ #7 uds::Service::ExecuteServiceLoop()
+ #8 main
+ #9 ???
+ #10 __libc_start_main
+ #11 _start
+
+[Error] Failed to remove data for hash 55722fb9a13eead7ecca8676d65241fb. Failure received from service
+ #2 print_call_stack(int)
+ #3 process_remove_multiple_command(uds_system_t*, uds_command_t*)
+ #4 uds_process_command(uds_system_t*, uds_command_t*)
+ #5 uds::ServiceCommandListener::ProcessNextCommand()
+ #6 uds::ServiceCommandListener::ExecuteCommandListenerLoop()
+ #7 uds::Service::ExecuteServiceLoop()
+ #8 main
+ #9 ???
+ #10 __libc_start_main
+ #11 _start
+
+[Error] Failed to remove data for hash c04659c39063ed012a02d104badcf810. Failure received from service
+ #2 print_call_stack(int)
+ #3 process_remove_multiple_command(uds_system_t*, uds_command_t*)
+ #4 uds_process_command(uds_system_t*, uds_command_t*)
+ #5 uds::ServiceCommandListener::ProcessNextCommand()
+ #6 uds::ServiceCommandListener::ExecuteCommandListenerLoop()
+ #7 uds::Service::ExecuteServiceLoop()
+ #8 main
+ #9 ???
+ #10 __libc_start_main
+ #11 _start
+
+[Error] Failed to remove data for hash 3bb6b1b7c5315c5db08f73886f8d7bb2. Failure received from service
+ #2 print_call_stack(int)
+ #3 process_remove_multiple_command(uds_system_t*, uds_command_t*)
+ #4 uds_process_command(uds_system_t*, uds_command_t*)
+ #5 uds::ServiceCommandListener::ProcessNextCommand()
+ #6 uds::ServiceCommandListener::ExecuteCommandListenerLoop()
+ #7 uds::Service::ExecuteServiceLoop()
+ #8 main
+ #9 ???
+ #10 __libc_start_main
+ #11 _start
+

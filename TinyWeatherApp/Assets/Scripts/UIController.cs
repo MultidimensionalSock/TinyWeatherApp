@@ -24,8 +24,8 @@ public class UIController : MonoBehaviour
     } 
     
     void UpdateUI()
-    { 
-        weatherText.text = WeatherData.Instance.WeatherCode.ToString();
+    {
+        weatherText.text = WeatherData.Instance.WeatherCodeName;
         TemperatureText.text = WeatherData.Instance.Temperature.ToString();
         ApparentTemperatureText.text = WeatherData.Instance.ApparentTemperature.ToString();
         TimeText.text = DateTime.Now.ToString("HH:mm:ss");

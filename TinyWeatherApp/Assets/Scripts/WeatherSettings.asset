@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66d37b97c5b31aabc96c467b1ee02dcb, type: 3}
+  m_Name: WeatherSettings
+  m_EditorClassIdentifier: Assembly-CSharp::WeatherSettings
+  weatherState:
+  - weather: 2
+    weatherCode: 3
+    weatherDirection: {x: 0, y: 0, z: 0, w: 0}
+    slopeThreshold: -0.02
+    coverageAmount: 0
+    patchSize: 0.05
+    warpStrength: 0
+    edgeNoise: 0
+    edgeSoftness: 0.005
+    weatherOpacity: 0.373
+    snowColor: {r: 0, g: 0, b: 0, a: 0}
+    snowShadowTint: {r: 0, g: 0, b: 0, a: 0}
+    snowEdgeDarkness: 0
+    snowSparkle: 0
+    puddleTintColor: {r: 0, g: 0, b: 0, a: 0}
+    puddleDarkening: 0
+    puddleSpecularBoost: 0
+    wetSheenFresnel: 0
+    reflectionStrength: 0
+    puddleSmoothness: 0
+    puddleDistortion: 0
+  - weather: 0
+    weatherCode: 0
+    weatherDirection: {x: 0, y: 0, z: 0, w: 0}
+    slopeThreshold: 0
+    coverageAmount: 0
+    patchSize: 0.05
+    warpStrength: 0
+    edgeNoise: 0
+    edgeSoftness: 0.005
+    weatherOpacity: 0
+    snowColor: {r: 0, g: 0, b: 0, a: 0}
+    snowShadowTint: {r: 0, g: 0, b: 0, a: 0}
+    snowEdgeDarkness: 0
+    snowSparkle: 0
+    puddleTintColor: {r: 0, g: 0, b: 0, a: 0}
+    puddleDarkening: 0
+    puddleSpecularBoost: 0
+    wetSheenFresnel: 0
+    reflectionStrength: 0
+    puddleSmoothness: 0
+    puddleDistortion: 0

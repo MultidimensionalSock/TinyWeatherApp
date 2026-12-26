@@ -6,7 +6,7 @@ using System.Collections.Generic;
 [CreateAssetMenu(fileName = "WeatherSettings", menuName = "Scriptable Objects/WeatherSettings")]
 public class WeatherSettings : ScriptableObject
 {
-    [SerializeReference] public List<WeatherState> weatherStates;
+     [SerializeField] public List<WeatherState> weatherState = new List<WeatherState>();
 }
 
 [Serializable]

@@ -15,9 +15,9 @@ public class OpenMeteo : MonoBehaviour
     private float _longitude;
     public float testLatitude;
     public float testLongitude;
-    public DateTime LastUpdatedWeather; 
-    public DateTime LastUpdatedDate;
-    private bool StartUpdate = false;
+    public DateTime lastUpdatedWeather; 
+    public DateTime lastUpdatedDate;
+    private bool _startUpdate = false;
      
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -36,35 +36,35 @@ public class OpenMeteo : MonoBehaviour
         } */
 
         StartCoroutine(GetSunriseAndSunset());
-        StartCoroutine(GetCurrentWeather()); 
+        StartCoroutine(GetHourlyWeather());  
     }
  
     void Update()
     {
         
-        if (!StartUpdate)
+        if (!_startUpdate)
         {
             return; 
         }
         
-        if (LastUpdatedDate.DayOfYear != DateTime.Now.DayOfYear)
+        if (lastUpdatedDate.DayOfYear != DateTime.Now.DayOfYear)
         {
             StartCoroutine(GetSunriseAndSunset());
         }
 
-        DateTime compare = LastUpdatedWeather;
-        if (compare.AddMinutes(15) < DateTime.Now)
+        DateTime compare = lastUpdatedWeather;
+        if (compare.AddMinutes(60) < DateTime.Now)
         {
-            StartCoroutine(GetCurrentWeather());
+            StartCoroutine(GetHourlyWeather());
         }
         
     }
  
-    IEnumerator GetCurrentWeather()
+    IEnumerator GetHourlyWeather()
     {
         string URI = "https://api.open-meteo.com/v1/forecast?latitude=" + _latitude + 
                      "&longitude="+ _longitude+
-                     "&current=weather_code,temperature_2m,apparent_temperature";
+                     "&hourly=temperature_2m,snow_depth,weather_code,apparent_temperature,cloud_cover&forecast_hours=1";
         
         UnityWebRequest www = UnityWebRequest.Get(URI);
         Debug.Log(URI);
@@ -79,12 +79,14 @@ public class OpenMeteo : MonoBehaviour
         var data = JObject.Parse(text);
         Debug.Log(text); 
         
-        LastUpdatedWeather =  DateTime.Parse(data.SelectToken("current.time", true).ToObject<string>(), null, System.Globalization.DateTimeStyles.RoundtripKind);
-        WMOCode weathercode = (WMOCode)data.SelectToken("current.weather_code", true).ToObject<int>();
-        float temp = data.SelectToken("current.temperature_2m", true).ToObject<float>();
-        float apt_temp = data.SelectToken("current.apparent_temperature", true).ToObject<float>(); 
-        WeatherData.Instance.SetCurrentWeather(weathercode, temp, apt_temp);
-        StartUpdate =  true;
+        lastUpdatedWeather =  DateTime.Parse(data.SelectToken("hourly.time", true).ToObject<string[]>()[0], null, System.Globalization.DateTimeStyles.RoundtripKind);
+        WMOCode weathercode = (WMOCode)data.SelectToken("hourly.weather_code", true).ToObject<int[]>()[0];
+        float temperature = data.SelectToken("hourly.temperature_2m", true).ToObject<float[]>()[0];
+        float apt_temperature = data.SelectToken("hourly.apparent_temperature", true).ToObject<float[]>()[0]; 
+        float cloudCover = data.SelectToken("hourly.cloud_cover", true).ToObject<float[]>()[0]; 
+        float snowDepth = data.SelectToken("hourly.snow_depth", true).ToObject<float[]>()[0]; 
+        WeatherData.Instance.SetCurrentWeather(weathercode, temperature, apt_temperature, cloudCover, snowDepth);
+        _startUpdate =  true;
     } 
 
     IEnumerator GetSunriseAndSunset()
@@ -108,7 +110,7 @@ public class OpenMeteo : MonoBehaviour
         DateTime sunrise = DateTime.Parse(data.SelectToken("daily.sunrise", true).ToObject<string[]>()[0], null, System.Globalization.DateTimeStyles.RoundtripKind);
         DateTime sunset = DateTime.Parse(data.SelectToken("daily.sunset", true).ToObject<string[]>()[0], null, System.Globalization.DateTimeStyles.RoundtripKind); 
         WeatherData.Instance.SetSunriseData(sunrise, sunset);
-        LastUpdatedDate =  DateTime.Now; 
+        lastUpdatedDate =  DateTime.Now; 
         
     } 
 }
